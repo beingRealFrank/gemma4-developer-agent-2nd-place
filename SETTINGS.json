@@ -1,0 +1,10 @@
+{
+  "BUNDLE_DIR": "./bundle",
+  "CONFIG_DIR": "./bundle/configs",
+  "OUTPUT_DIR": "./out",
+  "SUBMISSION_ZIP": "./out/submission.zip",
+  "TRAIN_DATA_CLEAN_PATH": null,
+  "TEST_DATA_CLEAN_PATH": null,
+  "MODEL_DIR": null,
+  "note": "No training or data: the submission is prompt and configuration only. Model: gemma-4-31b-it-qat-w4a16-ct, supplied by the competition."
+}
